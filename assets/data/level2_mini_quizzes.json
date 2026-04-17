@@ -1,0 +1,122 @@
+[
+  {
+    "quizIndex": 0,
+    "wordsRange": "1-20",
+    "questions": [
+      {"question": "Always", "choices": ["دائمًا", "أبدًا", "قريبًا", "عادةً"], "correct": 0},
+      {"question": "Sometimes", "choices": ["دائمًا", "أحيانًا", "متأخر", "الآن"], "correct": 1},
+      {"question": "Usually", "choices": ["عادةً", "أبدًا", "لاحقًا", "مبكر"], "correct": 0},
+      {"question": "Never", "choices": ["غالبًا", "أبدًا", "الآن", "قريبًا"], "correct": 1},
+      {"question": "Often", "choices": ["غالبًا", "أبدًا", "متأخر", "نفس"], "correct": 0},
+      {"question": "Early", "choices": ["متأخر", "مبكر", "الآن", "مختلف"], "correct": 1},
+      {"question": "Late", "choices": ["متأخر", "مبكر", "قريب", "أقل"], "correct": 0},
+      {"question": "Now", "choices": ["لاحقًا", "الآن", "دائمًا", "نفس"], "correct": 1},
+      {"question": "Later", "choices": ["الآن", "لاحقًا", "أكثر", "قريبًا"], "correct": 1},
+      {"question": "Soon", "choices": ["قريبًا", "أبدًا", "مهم", "صعب"], "correct": 0},
+      {"question": "Very", "choices": ["أقل", "جداً", "كفاية", "نفس"], "correct": 1},
+      {"question": "Too", "choices": ["جداً / أكثر من اللازم", "قليل", "نفس", "سهل"], "correct": 0},
+      {"question": "Enough", "choices": ["كفاية", "أكثر", "أقل", "مهم"], "correct": 0},
+      {"question": "More", "choices": ["أكثر", "أقل", "نفس", "قوي"], "correct": 0},
+      {"question": "Less", "choices": ["أكثر", "أقل", "جميل", "ضعيف"], "correct": 1},
+      {"question": "Same", "choices": ["مختلف", "نفس", "سهل", "قبيح"], "correct": 1},
+      {"question": "Different", "choices": ["مختلف", "نفس", "غني", "نظيف"], "correct": 0},
+      {"question": "Easy", "choices": ["صعب", "سهل", "مهم", "متسخ"], "correct": 1},
+      {"question": "Hard", "choices": ["سهل", "صعب", "فارغ", "مشغول"], "correct": 1},
+      {"question": "Important", "choices": ["ممل", "مهم", "آمن", "بعيد"], "correct": 1}
+    ]
+  },
+  {
+    "quizIndex": 1,
+    "wordsRange": "21-40",
+    "questions": [
+      {"question": "Interesting", "choices": ["مثير للاهتمام", "ممل", "جميل", "ضعيف"], "correct": 0},
+      {"question": "Boring", "choices": ["ممل", "مهم", "نظيف", "غني"], "correct": 0},
+      {"question": "Beautiful", "choices": ["قبيح", "جميل", "ضعيف", "قوي"], "correct": 1},
+      {"question": "Ugly", "choices": ["جميل", "قبيح", "غني", "فقير"], "correct": 1},
+      {"question": "Strong", "choices": ["ضعيف", "قوي", "متسخ", "نظيف"], "correct": 1},
+      {"question": "Weak", "choices": ["قوي", "ضعيف", "فارغ", "ممتلئ"], "correct": 1},
+      {"question": "Rich", "choices": ["غني", "فقير", "مشغول", "حر"], "correct": 0},
+      {"question": "Poor", "choices": ["غني", "فقير", "آمن", "خطير"], "correct": 1},
+      {"question": "Clean", "choices": ["متسخ", "نظيف", "بعيد", "قريب"], "correct": 1},
+      {"question": "Dirty", "choices": ["نظيف", "متسخ", "يمين", "يسار"], "correct": 1},
+      {"question": "Full", "choices": ["فارغ", "ممتلئ", "فوق", "تحت"], "correct": 1},
+      {"question": "Empty", "choices": ["ممتلئ", "فارغ", "داخل", "خارج"], "correct": 1},
+      {"question": "Busy", "choices": ["مشغول", "حر", "بين", "حول"], "correct": 0},
+      {"question": "Free", "choices": ["مشغول", "فاضي / حر", "قبل", "بعد"], "correct": 1},
+      {"question": "Safe", "choices": ["آمن", "خطير", "يبدأ", "ينهي"], "correct": 0},
+      {"question": "Dangerous", "choices": ["آمن", "خطير", "يحاول", "يتعلم"], "correct": 1},
+      {"question": "Near", "choices": ["بعيد", "قريب", "يشرح", "يسأل"], "correct": 1},
+      {"question": "Far", "choices": ["قريب", "بعيد", "يجيب", "يساعد"], "correct": 1},
+      {"question": "Left", "choices": ["يمين", "يسار", "يتصل", "يرسل"], "correct": 1},
+      {"question": "Right", "choices": ["يمين", "يسار", "يفتح", "يغلق"], "correct": 0}
+    ]
+  },
+  {
+    "quizIndex": 2,
+    "wordsRange": "41-60",
+    "questions": [
+      {"question": "Up", "choices": ["فوق", "تحت", "داخل", "خارج"], "correct": 0},
+      {"question": "Down", "choices": ["فوق", "تحت", "بين", "حول"], "correct": 1},
+      {"question": "Inside", "choices": ["خارج", "داخل", "قبل", "بعد"], "correct": 1},
+      {"question": "Outside", "choices": ["داخل", "خارج", "يبدأ", "ينهي"], "correct": 1},
+      {"question": "Between", "choices": ["حول", "بين", "يحاول", "يتعلم"], "correct": 1},
+      {"question": "Around", "choices": ["بين", "حول", "يعلّم", "يتذكر"], "correct": 1},
+      {"question": "Before", "choices": ["بعد", "قبل", "ينسى", "يفهم"], "correct": 1},
+      {"question": "After", "choices": ["قبل", "بعد", "يشرح", "يسأل"], "correct": 1},
+      {"question": "Start", "choices": ["ينهي", "يبدأ", "يجيب", "يساعد"], "correct": 1},
+      {"question": "Finish", "choices": ["يبدأ", "ينهي", "يتصل", "يرسل"], "correct": 1},
+      {"question": "Try", "choices": ["يحاول", "يتعلم", "يستقبل", "يفتح"], "correct": 0},
+      {"question": "Learn", "choices": ["يعلّم", "يتعلم", "يغلق", "يشغل"], "correct": 1},
+      {"question": "Teach", "choices": ["يتعلم", "يعلّم", "يطفي", "ينتظر"], "correct": 1},
+      {"question": "Remember", "choices": ["ينسى", "يتذكر", "يستعجل", "يتوقف"], "correct": 1},
+      {"question": "Forget", "choices": ["يتذكر", "ينسى", "يبدأ", "يستمر"], "correct": 1},
+      {"question": "Understand", "choices": ["يفهم", "يشرح", "يختار", "يقرر"], "correct": 0},
+      {"question": "Explain", "choices": ["يفهم", "يشرح", "يخطط", "يبني"], "correct": 1},
+      {"question": "Ask", "choices": ["يسأل", "يجيب", "ينشئ", "يستخدم"], "correct": 0},
+      {"question": "Answer", "choices": ["يسأل", "يجيب", "يجد", "يفقد"], "correct": 1},
+      {"question": "Help", "choices": ["يساعد", "يتصل", "يفوز", "يلعب"], "correct": 0}
+    ]
+  },
+  {
+    "quizIndex": 3,
+    "wordsRange": "61-80",
+    "questions": [
+      {"question": "Call", "choices": ["يتصل", "يرسل", "يستقبل", "يفتح"], "correct": 0},
+      {"question": "Send", "choices": ["يغلق", "يرسل", "يشغل", "يطفي"], "correct": 1},
+      {"question": "Receive", "choices": ["يستقبل", "ينتظر", "يستعجل", "يتوقف"], "correct": 0},
+      {"question": "Open", "choices": ["يفتح", "يغلق", "يبدأ", "يستمر"], "correct": 0},
+      {"question": "Close", "choices": ["يفتح", "يغلق", "يختار", "يقرر"], "correct": 1},
+      {"question": "Turn on", "choices": ["يطفي", "يشغل", "يخطط", "يبني"], "correct": 1},
+      {"question": "Turn off", "choices": ["يشغل", "يطفي", "ينشئ", "يستخدم"], "correct": 1},
+      {"question": "Wait", "choices": ["ينتظر", "يستعجل", "يجد", "يفقد"], "correct": 0},
+      {"question": "Hurry", "choices": ["ينتظر", "يستعجل", "يفوز", "يلعب"], "correct": 1},
+      {"question": "Stop", "choices": ["يتوقف", "يبدأ", "يشاهد", "يستمع"], "correct": 0},
+      {"question": "Begin", "choices": ["ينهي", "يبدأ", "يسافر", "يزور"], "correct": 1},
+      {"question": "Continue", "choices": ["يستمر", "يختار", "يقابل", "يغادر"], "correct": 0},
+      {"question": "Choose", "choices": ["يختار", "يقرر", "يصل", "يبقى"], "correct": 0},
+      {"question": "Decide", "choices": ["يخطط", "يقرر", "يتعلم", "يعلّم"], "correct": 1},
+      {"question": "Plan", "choices": ["يخطط", "يبني", "يتذكر", "ينسى"], "correct": 0},
+      {"question": "Build", "choices": ["ينشئ", "يبني", "يفهم", "يشرح"], "correct": 1},
+      {"question": "Create", "choices": ["ينشئ", "يستخدم", "يسأل", "يجيب"], "correct": 0},
+      {"question": "Use", "choices": ["يجد", "يستخدم", "يساعد", "يتصل"], "correct": 1},
+      {"question": "Find", "choices": ["يجد", "يفقد", "يرسل", "يستقبل"], "correct": 0},
+      {"question": "Lose", "choices": ["يفوز", "يفقد", "يفتح", "يغلق"], "correct": 1}
+    ]
+  },
+  {
+    "quizIndex": 4,
+    "wordsRange": "81-100",
+    "questions": [
+      {"question": "Win", "choices": ["يفوز", "يلعب", "يشاهد", "يستمع"], "correct": 0},
+      {"question": "Play", "choices": ["يفوز", "يلعب", "يسافر", "يزور"], "correct": 1},
+      {"question": "Watch", "choices": ["يشاهد", "يستمع", "يقابل", "يغادر"], "correct": 0},
+      {"question": "Listen", "choices": ["يشاهد", "يستمع", "يصل", "يبقى"], "correct": 1},
+      {"question": "Travel", "choices": ["يسافر", "يزور", "يتعلم", "يعلّم"], "correct": 0},
+      {"question": "Visit", "choices": ["يسافر", "يزور", "يتذكر", "ينسى"], "correct": 1},
+      {"question": "Meet", "choices": ["يقابل", "يغادر", "يفهم", "يشرح"], "correct": 0},
+      {"question": "Leave", "choices": ["يقابل", "يغادر", "يسأل", "يجيب"], "correct": 1},
+      {"question": "Arrive", "choices": ["يصل", "يبقى", "يساعد", "يتصل"], "correct": 0},
+      {"question": "Stay", "choices": ["يصل", "يبقى", "يرسل", "يستقبل"], "correct": 1}
+    ]
+  }
+]

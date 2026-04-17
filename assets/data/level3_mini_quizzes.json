@@ -1,0 +1,122 @@
+[
+  {
+    "quizIndex": 0,
+    "wordsRange": "1-20",
+    "questions": [
+      {"question": "Actually", "choices": ["في الواقع", "ربما", "بالطبع", "لذلك"], "correct": 0},
+      {"question": "Probably", "choices": ["غالبًا", "ربما", "في الحقيقة", "بينما"], "correct": 0},
+      {"question": "Maybe", "choices": ["بالطبع", "ربما", "إلا إذا", "أثناء"], "correct": 1},
+      {"question": "Of course", "choices": ["على الأقل", "بالطبع", "لأن", "حتى لو"], "correct": 1},
+      {"question": "At least", "choices": ["على الأقل", "في حالة", "لذلك", "منذ"], "correct": 0},
+      {"question": "In fact", "choices": ["في الحقيقة", "في الواقع", "طالما", "بينما"], "correct": 0},
+      {"question": "For example", "choices": ["على سبيل المثال", "في حالة", "لأن", "لذلك"], "correct": 0},
+      {"question": "As soon as", "choices": ["طالما", "بمجرد أن", "أثناء", "حتى لو"], "correct": 1},
+      {"question": "As long as", "choices": ["بمجرد أن", "طالما", "لأن", "إلا إذا"], "correct": 1},
+      {"question": "In case", "choices": ["في حالة", "في الحقيقة", "لذلك", "بينما"], "correct": 0},
+      {"question": "Although", "choices": ["على الرغم من", "لأن", "منذ", "أثناء"], "correct": 0},
+      {"question": "However", "choices": ["ومع ذلك", "لذلك", "حتى لو", "طالما"], "correct": 0},
+      {"question": "Therefore", "choices": ["لذلك", "لأن", "في حالة", "ربما"], "correct": 0},
+      {"question": "Because", "choices": ["لأن", "لذلك", "بينما", "منذ"], "correct": 0},
+      {"question": "So that", "choices": ["لكي", "حتى لو", "طالما", "في الحقيقة"], "correct": 0},
+      {"question": "Even if", "choices": ["حتى لو", "إلا إذا", "أثناء", "لذلك"], "correct": 0},
+      {"question": "Unless", "choices": ["إلا إذا", "بينما", "لأن", "في حالة"], "correct": 0},
+      {"question": "While", "choices": ["بينما", "منذ", "لذلك", "ربما"], "correct": 0},
+      {"question": "Since", "choices": ["منذ / لأن", "أثناء", "طالما", "في الحقيقة"], "correct": 0},
+      {"question": "During", "choices": ["أثناء", "منذ", "لذلك", "على الأقل"], "correct": 0}
+    ]
+  },
+  {
+    "quizIndex": 1,
+    "wordsRange": "21-40",
+    "questions": [
+      {"question": "Agree", "choices": ["يوافق", "يعارض", "يقترح", "يوصي"], "correct": 0},
+      {"question": "Disagree", "choices": ["يوافق", "يعارض", "يفضل", "يقرر"], "correct": 1},
+      {"question": "Suggest", "choices": ["يقترح", "يوصي", "يرفض", "يقبل"], "correct": 0},
+      {"question": "Recommend", "choices": ["يقترح", "يوصي", "يسمح", "يمنع"], "correct": 1},
+      {"question": "Prefer", "choices": ["يفضل", "يقرر", "يحسن", "يطور"], "correct": 0},
+      {"question": "Decide", "choices": ["يقرر", "يرفض", "يزيد", "يقلل"], "correct": 0},
+      {"question": "Refuse", "choices": ["يرفض", "يقبل", "ينمو", "يغير"], "correct": 0},
+      {"question": "Accept", "choices": ["يرفض", "يقبل", "يبقى", "يصبح"], "correct": 1},
+      {"question": "Allow", "choices": ["يسمح", "يمنع", "يختار", "يقارن"], "correct": 0},
+      {"question": "Prevent", "choices": ["يسمح", "يمنع", "يفحص", "يختبر"], "correct": 1},
+      {"question": "Improve", "choices": ["يحسن", "يطور", "يتدرب", "يركز"], "correct": 0},
+      {"question": "Develop", "choices": ["يحسن", "يطور", "ينجح", "يفشل"], "correct": 1},
+      {"question": "Increase", "choices": ["يزيد", "يقلل", "يحقق", "يصل"], "correct": 0},
+      {"question": "Decrease", "choices": ["يزيد", "يقلل", "يفوّت", "يمسك"], "correct": 1},
+      {"question": "Reduce", "choices": ["يقلل", "ينمو", "يسقط", "يرمي"], "correct": 0},
+      {"question": "Grow", "choices": ["ينمو", "يغير", "يحضر", "يأخذ"], "correct": 0},
+      {"question": "Change", "choices": ["يغير", "يبقى", "يعطي", "يرسل"], "correct": 0},
+      {"question": "Stay", "choices": ["يبقى", "يصبح", "يستلم", "يشارك"], "correct": 0},
+      {"question": "Remain", "choices": ["يبقى", "يصبح", "يدعم", "يساعد"], "correct": 0},
+      {"question": "Become", "choices": ["يصبح", "يختار", "يحمي", "ينقذ"], "correct": 0}
+    ]
+  },
+  {
+    "quizIndex": 2,
+    "wordsRange": "41-60",
+    "questions": [
+      {"question": "Choose", "choices": ["يختار", "يقارن", "يفحص", "يختبر"], "correct": 0},
+      {"question": "Pick", "choices": ["يختار", "يتدرب", "يركز", "ينجح"], "correct": 0},
+      {"question": "Select", "choices": ["يختار", "يفشل", "يحقق", "يصل"], "correct": 0},
+      {"question": "Compare", "choices": ["يقارن", "يفوّت", "يمسك", "يسقط"], "correct": 0},
+      {"question": "Check", "choices": ["يفحص", "يرمي", "يحضر", "يأخذ"], "correct": 0},
+      {"question": "Test", "choices": ["يختبر", "يعطي", "يرسل", "يستلم"], "correct": 0},
+      {"question": "Practice", "choices": ["يتدرب", "يشارك", "يدعم", "يساعد"], "correct": 0},
+      {"question": "Train", "choices": ["يتدرب", "يحمي", "ينقذ", "يصلح"], "correct": 0},
+      {"question": "Focus", "choices": ["يركز", "يكسر", "يقطع", "يفتح"], "correct": 0},
+      {"question": "Concentrate", "choices": ["يركز", "يغلق", "يلتف", "يبحث عن"], "correct": 0},
+      {"question": "Succeed", "choices": ["ينجح", "يكتشف", "يستسلم", "يستمر"], "correct": 0},
+      {"question": "Fail", "choices": ["يفشل", "يعود", "يوافق", "يعارض"], "correct": 0},
+      {"question": "Achieve", "choices": ["يحقق", "يقترح", "يوصي", "يفضل"], "correct": 0},
+      {"question": "Reach", "choices": ["يصل", "يرفض", "يقبل", "يسمح"], "correct": 0},
+      {"question": "Miss", "choices": ["يفوّت", "يمنع", "يحسن", "يطور"], "correct": 0},
+      {"question": "Catch", "choices": ["يمسك", "يزيد", "يقلل", "ينمو"], "correct": 0},
+      {"question": "Hold", "choices": ["يمسك", "يغير", "يبقى", "يصبح"], "correct": 0},
+      {"question": "Drop", "choices": ["يسقط", "يختار", "يقارن", "يفحص"], "correct": 0},
+      {"question": "Throw", "choices": ["يرمي", "يختبر", "يتدرب", "يركز"], "correct": 0},
+      {"question": "Bring", "choices": ["يحضر", "ينجح", "يفشل", "يحقق"], "correct": 0}
+    ]
+  },
+  {
+    "quizIndex": 3,
+    "wordsRange": "61-80",
+    "questions": [
+      {"question": "Take", "choices": ["يأخذ", "يعطي", "يرسل", "يستلم"], "correct": 0},
+      {"question": "Give", "choices": ["يأخذ", "يعطي", "يشارك", "يدعم"], "correct": 1},
+      {"question": "Send", "choices": ["يرسل", "يساعد", "يحمي", "ينقذ"], "correct": 0},
+      {"question": "Receive", "choices": ["يستلم", "يصلح", "يكسر", "يقطع"], "correct": 0},
+      {"question": "Share", "choices": ["يشارك", "يفتح", "يغلق", "يلتف"], "correct": 0},
+      {"question": "Support", "choices": ["يدعم", "يبحث عن", "يكتشف", "يستسلم"], "correct": 0},
+      {"question": "Help", "choices": ["يساعد", "يستمر", "يعود", "يوافق"], "correct": 0},
+      {"question": "Protect", "choices": ["يحمي", "يعارض", "يقترح", "يوصي"], "correct": 0},
+      {"question": "Save", "choices": ["ينقذ / يوفر", "يفضل", "يقرر", "يرفض"], "correct": 0},
+      {"question": "Fix", "choices": ["يصلح", "يقبل", "يسمح", "يمنع"], "correct": 0},
+      {"question": "Break", "choices": ["يكسر", "يحسن", "يطور", "يزيد"], "correct": 0},
+      {"question": "Cut", "choices": ["يقطع", "يقلل", "ينمو", "يغير"], "correct": 0},
+      {"question": "Open up", "choices": ["يفتح", "يبقى", "يصبح", "يختار"], "correct": 0},
+      {"question": "Close down", "choices": ["يغلق", "يقارن", "يفحص", "يختبر"], "correct": 0},
+      {"question": "Turn around", "choices": ["يلتف", "يتدرب", "يركز", "ينجح"], "correct": 0},
+      {"question": "Look for", "choices": ["يبحث عن", "يفشل", "يحقق", "يصل"], "correct": 0},
+      {"question": "Find out", "choices": ["يكتشف", "يفوّت", "يمسك", "يسقط"], "correct": 0},
+      {"question": "Give up", "choices": ["يستسلم", "يرمي", "يحضر", "يأخذ"], "correct": 0},
+      {"question": "Go on", "choices": ["يستمر", "يعطي", "يرسل", "يستلم"], "correct": 0},
+      {"question": "Come back", "choices": ["يعود", "يشارك", "يدعم", "يساعد"], "correct": 0}
+    ]
+  },
+  {
+    "quizIndex": 4,
+    "wordsRange": "81-100",
+    "questions": [
+      {"question": "Actually", "choices": ["في الواقع", "ربما", "إلا إذا", "بينما"], "correct": 0},
+      {"question": "Although", "choices": ["على الرغم من", "لذلك", "لأن", "بينما"], "correct": 0},
+      {"question": "However", "choices": ["ومع ذلك", "لذلك", "حتى لو", "طالما"], "correct": 0},
+      {"question": "Therefore", "choices": ["لذلك", "لأن", "في حالة", "ربما"], "correct": 0},
+      {"question": "Because", "choices": ["لأن", "لذلك", "بينما", "منذ"], "correct": 0},
+      {"question": "Agree", "choices": ["يوافق", "يعارض", "يقترح", "يوصي"], "correct": 0},
+      {"question": "Improve", "choices": ["يحسن", "يقلل", "يبقى", "يصبح"], "correct": 0},
+      {"question": "Succeed", "choices": ["ينجح", "يفشل", "يحقق", "يصل"], "correct": 0},
+      {"question": "Give up", "choices": ["يستسلم", "يستمر", "يعود", "يبدأ"], "correct": 0},
+      {"question": "Come back", "choices": ["يعود", "يذهب", "يبقى", "يصبح"], "correct": 0}
+    ]
+  }
+]
